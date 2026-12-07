@@ -1,5 +1,5 @@
 boto3>=1.35
-mcp>=1.9
+mcp>=1.9,<2
 slack-bolt>=1.21
 openpyxl>=3.1
 python-docx>=1.1
